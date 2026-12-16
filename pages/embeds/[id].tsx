@@ -116,7 +116,7 @@ export async function getServerSideProps(context: any) {
     );
     let response = await teste();
 
-    if (response) {
+    if (response && response.length > 0) {
         return {
             props: response.find((x: any) => x.id === context.query.id),
         };

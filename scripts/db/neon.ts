@@ -22,3 +22,14 @@ export async function teste() {
 
     return result
 }
+
+export async function pessoas() {
+    await sql`CREATE TABLE IF NOT EXISTS "pessoas" (
+        "id" text PRIMARY KEY,
+        "url" text
+    )`;
+
+    const result = await sql`SELECT * FROM pessoas`;
+
+    return result
+}
